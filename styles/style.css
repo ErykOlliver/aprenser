@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400..900&display=swap');
+
+:root {
+    font-family: "Maven Pro", sans-serif;
+    font-size: 16px;
+    scroll-behavior: smooth;
+    --menu-height: 80px
+}
+
+body {
+    min-width: 1440px;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    width: 100%;
+    height: var(--menu-height);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2A2A2A;
+    padding: 1rem;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.navbar-container {
+    display: flex;
+    width: 70%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-container-nav_list {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+}
+
+.navbar-container-nav_item a {
+    border: 0.1rem solid #FED001;
+    padding: 1rem;
+    color: #FED001;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+#sec_hero {
+    margin-top: calc(var(--menu-height) + 3rem);
+    width: 100%;
+    height: fit-content;
+    background: linear-gradient(#FFFFFF, #FFFF38);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec_hero-container {
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sec_hero-container-presentation {
+    display: flex;
+    flex-direction: column;
+}
+
+.sec_hero-container-text {
+    font-size: 5rem;
+    padding: 0;
+}
+
+.sec_hero-cta {
+    font-size: 1.2rem;
+    width: fit-content;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+    background-color: #FED001;
+    border: none;
+    font-weight: bold;
+}
+
+#sec_courses {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec_courses-container {
+    width: 70%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.sec_courses-container-title {
+    font-size: 2.5rem;
+}
+
+.sec_courses-container-courses_list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.sec_courses-container-courses_list-course {
+    width: 100%;
+    height: 454.3px;
+    border-radius: 0.4rem;
+    box-shadow: 0rem 0rem 0.1rem 0.1rem rgba(0, 0, 0, 0.151);
+}
+
+.sec_courses-container-courses_list-course img {
+    width: 100%;
+}
+
+.sec_courses-container-courses_list-course-title {
+    margin: 0;
+    padding: 1rem;
+    font-size: 1.5rem;
+}
+
+.sec_courses-container-courses_list-course-description {
+    margin: 0;
+    color: rgba(0, 0, 0, 0.747);
+    padding: 1rem;
+    font-size: 1rem;
+}
+
+.sec_courses-container-cta {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    width: fit-content;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+    background-color: #FED001;
+    border: none;
+    font-weight: bold;
+}
+
+#sec_our_school {
+    width: 100%;
+    height: fit-content;
+    background-color: #003464;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5rem;
+}
+
+.sec_our_school-container {
+    display: flex;
+    width: 70%;
+    gap: 2rem;
+}
+
+.sec_our_school-container-presentation {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sec_our_school-container-presentation-title {
+    font-size: 2.5rem;
+}
+
+.sec_our_school-container-presentation-description {
+    font-size: 1.2rem;
+}
+
+#sec_contact {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #EEF3F5;
+    padding-top: 2rem;
+}
+
+.sec_contact-container {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.sec_contact-container iframe{
+    width: 100%;
+}
+
+.sec_contact-container-title {
+    font-size: 2.5rem;
+}
+
+.sec_contact-container-informations {
+    color: #071D2E;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.sec_contact-container-informations-info {
+    text-align: end;
+    padding-right: 2rem;
+}
+
+#foo{
+    width: 100%;
+    height: var(--menu-height);
+    background-color: #2A2A2A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.foo-text{
+    color: white;
+    font-size: 1rem;
+}
